@@ -1,0 +1,49 @@
+{
+  "expo": {
+    "name": "Saathi - সাথী",
+    "slug": "saathi-drowsiness",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "scheme": "saathi",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0b1020"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Saathi needs your front camera to watch for signs of drowsiness while you drive. Video is processed entirely on your phone — nothing is uploaded.",
+          "microphonePermission": false,
+          "recordAudioAndroid": false
+        }
+      ]
+    ],
+    "ios": {
+      "bundleIdentifier": "ai.saathi.drowsiness",
+      "supportsTablet": false,
+      "infoPlist": {
+        "NSCameraUsageDescription": "Saathi needs your front camera to watch for signs of drowsiness while you drive. সাথী আপনার সামনের ক্যামেরা ব্যবহার করে ড্রাইভিংয়ের সময় ক্লান্তির লক্ষণ লক্ষ্য করে। কোনো ভিডিও আপলোড করা হয় না।"
+      }
+    },
+    "android": {
+      "package": "ai.saathi.drowsiness",
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.VIBRATE",
+        "android.permission.WAKE_LOCK"
+      ],
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0b1020"
+      }
+    },
+    "extra": {
+      "saathiBackendUrl": "http://localhost:8000"
+    }
+  }
+}
